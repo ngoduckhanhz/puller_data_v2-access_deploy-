@@ -3,11 +3,64 @@ import { pgEnum, pgTable as table } from "drizzle-orm/pg-core";
 import * as t from "drizzle-orm/pg-core";
 import { db, types } from "@duneanalytics/sim-idx";
 
-export const poolCreated = table("pool_created", {
+export const tornadoDeposit = table("tornado_deposit", {
   chainId: db.uint64('chain_id'),
-  caller: db.address('caller'),
-  pool: db.address('pool'),
+  protocol: t.text('protocol'),
+  contractAddress: db.address('contract_address'),
+  txnHash: db.bytes32('txn_hash'),
+  blockNumber: db.uint64('block_number'),
+  blockTimestamp: db.uint64('block_timestamp'),
+  commitment: db.bytes32('commitment'),
+  leafIndex: db.uint32('leaf_index'),
+  depositor: db.address('depositor'),
+  amount: db.uint256('amount'),
+})
+
+export const tornadoWithdraw = table("tornado_withdraw", {
+  chainId: db.uint64('chain_id'),
+  protocol: t.text('protocol'),
+  contractAddress: db.address('contract_address'),
+  txnHash: db.bytes32('txn_hash'),
+  blockNumber: db.uint64('block_number'),
+  blockTimestamp: db.uint64('block_timestamp'),
+  recipient: db.address('recipient'),
+  nullifierHash: db.bytes32('nullifier_hash'),
+  relayer: db.address('relayer'),
+  fee: db.uint256('fee'),
+  amount: db.uint256('amount'),
+})
+
+export const uniswapV2Swap = table("uniswap_v2_swap", {
+  chainId: db.uint64('chain_id'),
+  protocol: t.text('protocol'),
+  pairAddress: db.address('pair_address'),
+  txnHash: db.bytes32('txn_hash'),
+  blockNumber: db.uint64('block_number'),
+  blockTimestamp: db.uint64('block_timestamp'),
+  sender: db.address('sender'),
+  to: db.address('to'),
   token0: db.address('token0'),
   token1: db.address('token1'),
-  fee: db.uint24('fee'),
+  amount0In: db.uint256('amount0_in'),
+  amount1In: db.uint256('amount1_in'),
+  amount0Out: db.uint256('amount0_out'),
+  amount1Out: db.uint256('amount1_out'),
+})
+
+export const uniswapV3Swap = table("uniswap_v3_swap", {
+  chainId: db.uint64('chain_id'),
+  protocol: t.text('protocol'),
+  poolAddress: db.address('pool_address'),
+  txnHash: db.bytes32('txn_hash'),
+  blockNumber: db.uint64('block_number'),
+  blockTimestamp: db.uint64('block_timestamp'),
+  sender: db.address('sender'),
+  recipient: db.address('recipient'),
+  token0: db.address('token0'),
+  token1: db.address('token1'),
+  amount0: db.int256('amount0'),
+  amount1: db.int256('amount1'),
+  sqrtPriceX96: db.uint160('sqrt_price_x96'),
+  liquidity: db.uint128('liquidity'),
+  tick: db.int24('tick'),
 })
