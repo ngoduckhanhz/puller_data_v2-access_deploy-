@@ -1,0 +1,1030 @@
+          "sender": "7a250d5630b4cf539739df2c5dacb4c659f2488d",
+          "to": "ef5f7c7e71dcd7e47c52fff864cf27da7515e3ce",
+          "token0": "1fdce4ae3bae19955504f15b9e9becc93efa69fc",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "3933b5de6488b7b3e4a01894cbdac249702c396131ddbfa8ba02e7216d5d4621"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "558761851376114",
+          "amount1In": "705453654990344054",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "cf34ad7b4489d18880f98056f0f75b206d8f35e0",
+          "protocol": "UniswapV2",
+          "sender": "3328f7f4a1d1c57c35df56bbf0c9dcafca309c49",
+          "to": "71186c4cefb7f3a99b7d3f5b6cb5bf2657444301",
+          "token0": "1fdce4ae3bae19955504f15b9e9becc93efa69fc",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "50838e59c55b2803ca53a8ab512120f010aaf56385a315883e7755c6069f9080"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "209205476550900",
+          "amount1In": "271064407508441535",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "cf34ad7b4489d18880f98056f0f75b206d8f35e0",
+          "protocol": "UniswapV2",
+          "sender": "7a250d5630b4cf539739df2c5dacb4c659f2488d",
+          "to": "02ffefb49360d51701a50d2be0b015ac925c67fb",
+          "token0": "1fdce4ae3bae19955504f15b9e9becc93efa69fc",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "20452c729a84480fb5fa3464869700ba582f8785fc4c39d64f81cd062df71ac9"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "76681306720698368",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "745357937605659",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "cc69a60b1b7cfae2cc174ce59395d026bc8e517a",
+          "protocol": "UniswapV2",
+          "sender": "f0a12fefa78181a3749474db31d09524fa87b1f7",
+          "to": "f0a12fefa78181a3749474db31d09524fa87b1f7",
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "ec877e6753e78998923271e9b074cd56cbe6c04a",
+          "txnHash": "25a4fd18db14978cc3eaf6c2273c0ea29d41f008bb4d5060990f9a413a6fde29"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "5999999820224464080152297472",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "76869430583230464",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "653af8a5d63b676fbed216d6e135e738e9523e59",
+          "protocol": "UniswapV2",
+          "sender": "f0a12fefa78181a3749474db31d09524fa87b1f7",
+          "to": "f0a12fefa78181a3749474db31d09524fa87b1f7",
+          "token0": "902183836f273c424a67c189bf098c8bef1a0e39",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "25a4fd18db14978cc3eaf6c2273c0ea29d41f008bb4d5060990f9a413a6fde29"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "184151187",
+          "amount1In": "2784533068492350297795",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "0b07188b12e3bba6a680e553e23c4079e98a034b",
+          "protocol": "UniswapV2",
+          "sender": "6e4141d33021b52c91c28608403db4a0ffb50ec6",
+          "to": "6e4141d33021b52c91c28608403db4a0ffb50ec6",
+          "token0": "dac17f958d2ee523a2206206994597c13d831ec7",
+          "token1": "f944e35f95e819e752f3ccb5faf40957d311e8c5",
+          "txnHash": "0c1b6924f9c92adcb76fb1f65a357a84544a90d5d00c01d95593d6ec81ff31c9"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "416003950274",
+          "amount1In": "2803537969457940",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "55d5c232d921b9eaa6b37b5845e439acd04b4dba",
+          "protocol": "UniswapV2",
+          "sender": "000000009368119d68ad946330e56a947018572d",
+          "to": "035a397725d3c9fc5ddd3e56066b7b64c749014e",
+          "token0": "2b591e99afe9f32eaa6214f7b7629768c40eeb39",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "8cdf4b61a08b75b8298c945492df381de1ca4fcd62da2034f8a5684f05f0185a"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "416003950274",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "333782438131753037",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "035a397725d3c9fc5ddd3e56066b7b64c749014e",
+          "protocol": "UniswapV2",
+          "sender": "000000009368119d68ad946330e56a947018572d",
+          "to": "f25927ab792a098642f76ed0824cdf2ec99b01c9",
+          "token0": "2b591e99afe9f32eaa6214f7b7629768c40eeb39",
+          "token1": "3819f64f282bf135d62168c1e513280daf905e06",
+          "txnHash": "8cdf4b61a08b75b8298c945492df381de1ca4fcd62da2034f8a5684f05f0185a"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "333782438131753037",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "90895394209859109248",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "f25927ab792a098642f76ed0824cdf2ec99b01c9",
+          "protocol": "UniswapV2",
+          "sender": "000000009368119d68ad946330e56a947018572d",
+          "to": "ec649b868fec4a8155592377868005827c16bded",
+          "token0": "3819f64f282bf135d62168c1e513280daf905e06",
+          "token1": "d0a69fd9da28840603fbd76a8a0bccf0adb979e8",
+          "txnHash": "8cdf4b61a08b75b8298c945492df381de1ca4fcd62da2034f8a5684f05f0185a"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "2907207232158135",
+          "amount1In": "90895394209859109248",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "ec649b868fec4a8155592377868005827c16bded",
+          "protocol": "UniswapV2",
+          "sender": "000000009368119d68ad946330e56a947018572d",
+          "to": "000000009368119d68ad946330e56a947018572d",
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "d0a69fd9da28840603fbd76a8a0bccf0adb979e8",
+          "txnHash": "8cdf4b61a08b75b8298c945492df381de1ca4fcd62da2034f8a5684f05f0185a"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "3638466624848790825614",
+          "amount1In": "1138964542312355",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "805e4e1d6e6d93bac9ef91ce8d066fcb045984b7",
+          "protocol": "UniswapV2",
+          "sender": "2c242c8da2c5b25191bb6d2d88b8703446d28fc6",
+          "to": "c180869eeff55ee737e4b4f10d93b27b10bf976b",
+          "token0": "8929e9dbd2785e3ba16175e596cdd61520fee0d1",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "afb6b71d28f01828a0cc6444cf105c97b71e05225d11cfd7a907f6fc1f3710a7"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "3638466624848790825614",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "2724922",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "c180869eeff55ee737e4b4f10d93b27b10bf976b",
+          "protocol": "UniswapV2",
+          "sender": "2c242c8da2c5b25191bb6d2d88b8703446d28fc6",
+          "to": "b4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+          "token0": "8929e9dbd2785e3ba16175e596cdd61520fee0d1",
+          "token1": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "txnHash": "afb6b71d28f01828a0cc6444cf105c97b71e05225d11cfd7a907f6fc1f3710a7"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "2724922",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "1202385001143642",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "b4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+          "protocol": "UniswapV2",
+          "sender": "2c242c8da2c5b25191bb6d2d88b8703446d28fc6",
+          "to": "2c242c8da2c5b25191bb6d2d88b8703446d28fc6",
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "afb6b71d28f01828a0cc6444cf105c97b71e05225d11cfd7a907f6fc1f3710a7"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "80037000000000",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "794951203861565718",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "b1da1c29c8b3cc7f524be3b09ae3d32386f087b9",
+          "protocol": "UniswapV2",
+          "sender": "7a250d5630b4cf539739df2c5dacb4c659f2488d",
+          "to": "7a250d5630b4cf539739df2c5dacb4c659f2488d",
+          "token0": "8128dee5f5051485e759d799e76ed3067fd4d590",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "983024aacac40466ab028d4b5acc2ffac8247b6e06a7b3be67a93416d2fee2c9"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "16393000000000",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "159585869462991361",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "b1da1c29c8b3cc7f524be3b09ae3d32386f087b9",
+          "protocol": "UniswapV2",
+          "sender": "7a250d5630b4cf539739df2c5dacb4c659f2488d",
+          "to": "7a250d5630b4cf539739df2c5dacb4c659f2488d",
+          "token0": "8128dee5f5051485e759d799e76ed3067fd4d590",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "8982f716de13624d508b4137aa2238f12a6bd1faf1f0218c236f32db462c4e4a"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "21934000",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "9682428590108307",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "2e8135be71230c6b1b4045696d41c09db0414226",
+          "protocol": "UniswapV2",
+          "sender": "031f1ad10547b8deb43a36e5491c06a93812023a",
+          "to": "e3e23df7f25d30f54b6fd32a8ddacccf40752057",
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "d31c30027768083a2be1cca4af6134402299adfe12726ecda43374bd1b9c110e"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "305667247523332",
+          "amount1In": "9682428590108307",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "e3e23df7f25d30f54b6fd32a8ddacccf40752057",
+          "protocol": "UniswapV2",
+          "sender": "031f1ad10547b8deb43a36e5491c06a93812023a",
+          "to": "a5edb0b5be03a3ee213a45e824b8b291717c4403",
+          "token0": "9600e1241e71447c3384872a4f55cb227ba7f5f8",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "d31c30027768083a2be1cca4af6134402299adfe12726ecda43374bd1b9c110e"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "299140112024031202117595222",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "886799337904153",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "cfb26df385d790aa7e417394ec1196a3bd56aa8c",
+          "protocol": "UniswapV2",
+          "sender": "82d88875d64d60cbe9cbea47cb960ae0f04ebd4d",
+          "to": "82d88875d64d60cbe9cbea47cb960ae0f04ebd4d",
+          "token0": "774eaf7a53471628768dc679da945847d34b9a55",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "946966fd7f48562104603d0dd89c76d0b6cb1f72b5fd468115a23e14304a6613"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "4046368",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "1785863226362204",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "2e8135be71230c6b1b4045696d41c09db0414226",
+          "protocol": "UniswapV2",
+          "sender": "82d88875d64d60cbe9cbea47cb960ae0f04ebd4d",
+          "to": "82d88875d64d60cbe9cbea47cb960ae0f04ebd4d",
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "9e388f0d175b17278b0df0761c95cc7d1079760ffc964c0e440a3ae8b59870cc"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "12532005281648869376",
+          "amount1In": "3413011378208768",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "fb8d6db914a636a4437e1056e1780ed3ae3aad5a",
+          "protocol": "UniswapV2",
+          "sender": "9c17f0b2bccd4d3ea7a2a9858eaa14d35cdcc0bc",
+          "to": "7f811f1eb3dc7eac61abbc0f1d9f4d90bdd95e00",
+          "token0": "6971fd17a3f82a7b9c957c82c6f4a5c8723ba6c9",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "169e5b8d3c9340871a14ce12a744356000b9bf0322ed4311f7dcc5a11a0193e0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "12519473276367220508",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "64047533099503845376",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "7f811f1eb3dc7eac61abbc0f1d9f4d90bdd95e00",
+          "protocol": "UniswapV2",
+          "sender": "9c17f0b2bccd4d3ea7a2a9858eaa14d35cdcc0bc",
+          "to": "d99ddad712f60c6cc8fda09e0c292aed68047216",
+          "token0": "6971fd17a3f82a7b9c957c82c6f4a5c8723ba6c9",
+          "token1": "90d702f071d2af33032943137ad0ab4280705817",
+          "txnHash": "169e5b8d3c9340871a14ce12a744356000b9bf0322ed4311f7dcc5a11a0193e0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "64047533099503845376",
+          "amount0Out": "0",
+          "amount1In": "0",
+          "amount1Out": "7929514",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "d99ddad712f60c6cc8fda09e0c292aed68047216",
+          "protocol": "UniswapV2",
+          "sender": "9c17f0b2bccd4d3ea7a2a9858eaa14d35cdcc0bc",
+          "to": "17c1ae82d99379240059940093762c5e4539aba5",
+          "token0": "90d702f071d2af33032943137ad0ab4280705817",
+          "token1": "dac17f958d2ee523a2206206994597c13d831ec7",
+          "txnHash": "169e5b8d3c9340871a14ce12a744356000b9bf0322ed4311f7dcc5a11a0193e0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV2Swap",
+        "fields": {
+          "amount0In": "0",
+          "amount0Out": "3503836430860288",
+          "amount1In": "7929514",
+          "amount1Out": "0",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "pairAddress": "17c1ae82d99379240059940093762c5e4539aba5",
+          "protocol": "UniswapV2",
+          "sender": "9c17f0b2bccd4d3ea7a2a9858eaa14d35cdcc0bc",
+          "to": "9c17f0b2bccd4d3ea7a2a9858eaa14d35cdcc0bc",
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "dac17f958d2ee523a2206206994597c13d831ec7",
+          "txnHash": "169e5b8d3c9340871a14ce12a744356000b9bf0322ed4311f7dcc5a11a0193e0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "events": [
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-114683503082929176077620698",
+          "amount1": "200000000000000000",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39095916497508424169487",
+          "poolAddress": "70307790d81aba6a65de99c18865416e1eefc13e",
+          "protocol": "UniswapV3",
+          "recipient": "0a2e90d307beb7b37f4ee54fcc939df46924ea15",
+          "sender": "68b3465833fb72a70ecdf485e0e4c7bd8665fc45",
+          "sqrtPriceX96": "3498746083118401166138417",
+          "tick": -200564,
+          "token0": "593e989f08e8d3ebea0ca5a17c7990d634812bc5",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "e73f3a5dd1e31d0b97ccd416437834ac3705be3c01f9337a44e51bfb1750e96e"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-126957954572851170969",
+          "amount1": "145952435",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "205126346334599424",
+          "poolAddress": "735a26a57a0a0069dfabd41595a970faf5e1ee8b",
+          "protocol": "UniswapV3",
+          "recipient": "1f2f10d1c40777ae1da742455c65828ff36df387",
+          "sender": "1f2f10d1c40777ae1da742455c65828ff36df387",
+          "sqrtPriceX96": "84972358736218802829526",
+          "tick": -274925,
+          "token0": "1a7e4e63778b4f12a199c062f3efdd288afcbce8",
+          "token1": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "txnHash": "c997639e81d02c37500f6741954be76d5fe09ca7b784f922c9d95f8d928909c0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-1545689369",
+          "amount1": "682299758773010432",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "279797623144097545",
+          "poolAddress": "e0554a476a092703abdb3ef35c80e0d76d32939f",
+          "protocol": "UniswapV3",
+          "recipient": "1f2f10d1c40777ae1da742455c65828ff36df387",
+          "sender": "1f2f10d1c40777ae1da742455c65828ff36df387",
+          "sqrtPriceX96": "1664598768306702697922678237318691",
+          "tick": 199065,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "c997639e81d02c37500f6741954be76d5fe09ca7b784f922c9d95f8d928909c0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "52365561",
+          "amount1": "-23108208131842678",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "2633991557986456599",
+          "poolAddress": "88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "1664747417064886571663933102163305",
+          "tick": 199066,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "92e4344f0f1a57b781d7fdb78c8a6dc10c905f9251b67fc4b0998490fdf0ab60"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-7758916562871720521030664728",
+          "amount1": "23108208131842678",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "1621516128686914434285092",
+          "poolAddress": "fb012ebf4e7e28359fcfd5f2f4fd6fe787fe8f7f",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "137088243198358799434128",
+          "tick": -265358,
+          "token0": "774eaf7a53471628768dc679da945847d34b9a55",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "92e4344f0f1a57b781d7fdb78c8a6dc10c905f9251b67fc4b0998490fdf0ab60"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "442190753486337833943625",
+          "amount1": "-72508509443534798",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39095916497508424169487",
+          "poolAddress": "bd575080a5004bc2837201581368000e3fa7b707",
+          "protocol": "UniswapV3",
+          "recipient": "80a64c6d7f12c47b7c66c5b4e20e72bc1fcd5d9e",
+          "sender": "80a64c6d7f12c47b7c66c5b4e20e72bc1fcd5d9e",
+          "sqrtPriceX96": "32170817188038302951143681",
+          "tick": -156189,
+          "token0": "0f527634596c356fe151593162bb892dcea3c4dc",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "1451ed542051691904d393e9f4e8f0909d6e9671c599ce069771adf1f8ca0887"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-203745051",
+          "amount1": "90000000000000000",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "2633991557986456599",
+          "poolAddress": "88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "1664750122832616677385777488168590",
+          "tick": 199067,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "5bdd8042c5afb916561dbe73aac109ea1863124c5ed27e16ae3656cdefec92ae"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-203723096748293724217",
+          "amount1": "203745051",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "2501263568353160136717",
+          "poolAddress": "1e1dfff79d95725aaafd6b47af4fbc28d859ce28",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "79228472826648863354541",
+          "tick": -276324,
+          "token0": "8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+          "token1": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "txnHash": "5bdd8042c5afb916561dbe73aac109ea1863124c5ed27e16ae3656cdefec92ae"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-9995173",
+          "amount1": "4415160899481559",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "2633991557986456599",
+          "poolAddress": "88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "1664750255570393177849715587335144",
+          "tick": 199067,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "4228d38c4948385ca9b6e24dee8f97e73ac64df4beecb9b1581f95472c315a96"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "9995173",
+          "amount1": "-21148101275490720322",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "3796373722112025",
+          "poolAddress": "463a60837d50cc8901cd314ae454331260a8fff9",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "115604593538014463223905053040385972",
+          "tick": 283881,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "e7c6bf469e97eeb0bfb74c8dbff5bd47d4c1c98a",
+          "txnHash": "4228d38c4948385ca9b6e24dee8f97e73ac64df4beecb9b1581f95472c315a96"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-32597318576939601820369",
+          "amount1": "437958068847656250",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "147739976760094773409922",
+          "poolAddress": "084b5191bd08412952337b1108b6e5942418928f",
+          "protocol": "UniswapV3",
+          "recipient": "fe263102682933297cb65dc813e5193249769251",
+          "sender": "1103fc560de8b710983e7f3ec09d587f3f848566",
+          "sqrtPriceX96": "290086716742107371249177306",
+          "tick": -112204,
+          "token0": "744d70fdbe2ba4cf95131626614a1763df805b9e",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "3fedb17bf6b3d06c1cc7a396b14cf1678273fb9371c5118682686d7760d2df9e"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "563888058254971763",
+          "amount1": "-126105112803",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "744198034875578301",
+          "poolAddress": "7c706586679af2ba6d1a9fc2da9c6af59883fdd3",
+          "protocol": "UniswapV3",
+          "recipient": "fbd4cdb413e45a52e2c8312f670e9ce67e794c37",
+          "sender": "fbd4cdb413e45a52e2c8312f670e9ce67e794c37",
+          "sqrtPriceX96": "37516663795814217390776788",
+          "tick": -153114,
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "e0f63a424a4439cbe457d80e4f4b51ad25b2c56c",
+          "txnHash": "a4acf79529d748950e318a43173f003aa67db2b70159f5fb712c9332df93f069"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "340000000000000000",
+          "amount1": "-769975045",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "198063008971550464",
+          "poolAddress": "c7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+          "protocol": "UniswapV3",
+          "recipient": "24902aa0cf0000a08c0ea0b003b0c0bf600000e0",
+          "sender": "24902aa0cf0000a08c0ea0b003b0c0bf600000e0",
+          "sqrtPriceX96": "3770356602216455761869529",
+          "tick": -199069,
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "dac17f958d2ee523a2206206994597c13d831ec7",
+          "txnHash": "58e3a409393a0cc28ab2cfea2d0524d91e7bddc05921c4b3553cc3f62265cfb0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-340193199670646476",
+          "amount1": "324227377941274368",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "57736676399919527657046",
+          "poolAddress": "f649df4372d8bb3e6178e52fcd515519c78da348",
+          "protocol": "UniswapV3",
+          "recipient": "24902aa0cf0000a08c0ea0b003b0c0bf600000e0",
+          "sender": "24902aa0cf0000a08c0ea0b003b0c0bf600000e0",
+          "sqrtPriceX96": "77327551663057983534358222719",
+          "tick": -486,
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "e72b141df173b999ae7c1adcbf60cc9833ce56a8",
+          "txnHash": "58e3a409393a0cc28ab2cfea2d0524d91e7bddc05921c4b3553cc3f62265cfb0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "741729787828088431676936",
+          "amount1": "-36073639832977408",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39934712011549824864907",
+          "poolAddress": "6f045bb9f37081d717a604451d32e5b2b7f449b1",
+          "protocol": "UniswapV3",
+          "recipient": "000000d40b595b94918a28b27d1e2c66f43a51d3",
+          "sender": "000000d40b595b94918a28b27d1e2c66f43a51d3",
+          "sqrtPriceX96": "17524640494505422889181361",
+          "tick": -168338,
+          "token0": "16ae2fb0374fdd9c413a45c69f954b54a3cb0116",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "0380db869ddaaaec020bbdf76cc252f93dfa18e6f7c534ce85ea27f6f3d99776"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "1322319835941213133266437",
+          "amount1": "-63850473384363067",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39934712011549824864907",
+          "poolAddress": "6f045bb9f37081d717a604451d32e5b2b7f449b1",
+          "protocol": "UniswapV3",
+          "recipient": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sender": "66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "sqrtPriceX96": "17470362646727852691073985",
+          "tick": -168401,
+          "token0": "16ae2fb0374fdd9c413a45c69f954b54a3cb0116",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "f374878f6752aa5920f53a37e794d90efded29941061620512e7ee99ee74d3e9"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "14001749397735316778515",
+          "amount1": "-673951940345856",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39934712011549824864907",
+          "poolAddress": "6f045bb9f37081d717a604451d32e5b2b7f449b1",
+          "protocol": "UniswapV3",
+          "recipient": "000000d40b595b94918a28b27d1e2c66f43a51d3",
+          "sender": "000000d40b595b94918a28b27d1e2c66f43a51d3",
+          "sqrtPriceX96": "17469025564997024578339695",
+          "tick": -168402,
+          "token0": "16ae2fb0374fdd9c413a45c69f954b54a3cb0116",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "db562e56a53367443e980797b0dde5ae975b8bfe225ac9195c700718759651a0"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "30000000",
+          "amount1": "-13241488731088943",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "279797623144097545",
+          "poolAddress": "e0554a476a092703abdb3ef35c80e0d76d32939f",
+          "protocol": "UniswapV3",
+          "recipient": "6088d94c5a40cecd3ae2d4e0710ca687b91c61d0",
+          "sender": "6088d94c5a40cecd3ae2d4e0710ca687b91c61d0",
+          "sqrtPriceX96": "1664595018815161888006077203908500",
+          "tick": 199065,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "e8692965b45384132d3fa0d46f35f58cd642fcfcda17de35ea909ef7711ee61e"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "13241488731088943",
+          "amount1": "-178341655253640194984222",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39095916497508424169487",
+          "poolAddress": "d9e2c2721a30dabf283fe5e6942dda631dd4820a",
+          "protocol": "UniswapV3",
+          "recipient": "7534bb5ea1f292a404ba8bca5f29e1f211082f35",
+          "sender": "6088d94c5a40cecd3ae2d4e0710ca687b91c61d0",
+          "sqrtPriceX96": "292046105451460082460251156519389",
+          "tick": 164254,
+          "token0": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "token1": "e91c643e6a14d7a0d32b1496b7293f8f03951879",
+          "txnHash": "e8692965b45384132d3fa0d46f35f58cd642fcfcda17de35ea909ef7711ee61e"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "-4046368",
+          "amount1": "47664885995957310000",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "638960200654411330",
+          "poolAddress": "cb3b931e1e02c26399acc651bfd9c8c4385eecd0",
+          "protocol": "UniswapV3",
+          "recipient": "82d88875d64d60cbe9cbea47cb960ae0f04ebd4d",
+          "sender": "82d88875d64d60cbe9cbea47cb960ae0f04ebd4d",
+          "sqrtPriceX96": "271517883644246391454143366099333672",
+          "tick": 300959,
+          "token0": "a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "token1": "be9f61555f50dd6167f2772e9cf7519790d96624",
+          "txnHash": "9e388f0d175b17278b0df0761c95cc7d1079760ffc964c0e440a3ae8b59870cc"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      },
+      {
+        "name": "UniswapV3Swap",
+        "fields": {
+          "amount0": "2000629848891770349260959",
+          "amount1": "-5980034074893571",
+          "blockNumber": 22757345,
+          "blockTimestamp": 1750563431,
+          "chainId": 1,
+          "liquidity": "39095916497508424169487",
+          "poolAddress": "cc2c9204f26c4a2b4b58ca84a1afb9d2c10e7d9c",
+          "protocol": "UniswapV3",
+          "recipient": "e592427a0aece92de3edee1f18e0157c05861564",
+          "sender": "e592427a0aece92de3edee1f18e0157c05861564",
+          "sqrtPriceX96": "4347363678377673132255147",
+          "tick": -196221,
+          "token0": "ba8209981df963e0ef638fe1d3082ce7d26b9d52",
+          "token1": "c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "txnHash": "2b7ba194dbcb61c8187d95d2381ac5112fef58ab6ed9092d3b0846657c7de7ad"
+        },
+        "metadata": {
+          "blockNumber": 22757345,
+          "chainId": 1
+        }
+      }
+    ],
+    "errors": []
+  }
+]
